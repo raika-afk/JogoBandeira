@@ -1,0 +1,40 @@
+body{
+    font-family: Arial;
+    background: #f5f7fb;
+    text-align: center;
+}
+
+.caixa{
+    background: white;
+    width: 420px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+img{
+    width: 220px;
+    border: 1px solid black;
+    margin: 10px 0;
+}
+
+input{
+    padding:8px;
+    width:200px;
+}
+
+button{
+    padding:8px 15px;
+    cursor:pointer;
+}
+
+#msg{
+    font-weight:bold;
+    margin-top:10px;
+}
+
+#tempo{
+    color:red;
+    font-weight:bold;
+}
